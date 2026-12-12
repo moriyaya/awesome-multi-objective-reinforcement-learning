@@ -10,17 +10,17 @@
 
 <!-- /stats -->
 
-A reading list for learning, comparing and choosing policies when rewards compete.
+<img src="assets/morl-gaits.png" width="100%" alt="One quadruped illustrates three preferences, from an energy-saving walk through a balanced trot to a high-speed bound. Colored markers link each preference to its gait.">
 
-**[中文导读](GUIDE.zh-CN.md)** &ensp; · &ensp; **[Friday updates](CHANGELOG.md)** &ensp; · &ensp; **[Downloadable CSV](papers.csv)** &ensp; · &ensp; **[Environments and code](#resources)**
+*One robot, two objectives. How should its gait change as speed takes priority over energy efficiency?*
 
-<img src="assets/trade-offs.svg" width="100%" alt="Of four illustrative policies, A and C tie under equal weights. B beats D on both axes and maximizes the lower score.">
-
-*Four illustrative policies. Why does no linear weighting pick B? [Work through the example](GUIDE.zh-CN.md#example).*
+**[Papers](#papers)** &ensp; · &ensp; **[Benchmarks &amp; code](#resources)** &ensp; · &ensp; **[Friday updates](CHANGELOG.md)** &ensp; · &ensp; **[CSV](papers.csv)** &ensp; · &ensp; **[中文导读](GUIDE.zh-CN.md)**
 
 </div>
 
 ## Where to start
+
+The cover illustrates how preferences can shape behavior. Explore [preference-conditioned locomotion in PROMO](https://arxiv.org/abs/2610.01260) or [work through a four-policy example](GUIDE.zh-CN.md#example).
 
 | Your question | Reading path |
 |:---|:---|
