@@ -4,7 +4,7 @@
 
 ## Friday review
 
-The maintainer's Codex schedule runs on Fridays at 10:00 Asia/Shanghai. It searches for studies, verifies venues and code, then publishes verified changes to main. The GitHub workflow separately validates the catalog and checks links. A quiet week leaves the repository unchanged.
+The maintainer's Codex schedule runs on Fridays at 10:00 Asia/Shanghai. It searches for studies, verifies venues and code, then publishes verified changes to main. The GitHub workflow separately validates the catalog and checks links. Missing pages (404 or 410) fail the check. Other HTTP errors, browser challenges and timeouts are reported for manual review. A quiet week leaves the repository unchanged.
 
 1. Read the current remote catalog and latest notes. Search from the earlier of the last update and 30 days ago, including revised papers. Check older entries for delayed proceedings, new implementations and title changes.
 2. Use [arXiv](https://arxiv.org/), [Crossref](https://search.crossref.org/), [OpenReview](https://openreview.net/), official venues and author pages. Search title and abstract variants of multi-objective / multiobjective reinforcement learning, MORL, MOMDP, MOMARL, preference-conditioned policies, Pareto coverage, policy sets, nonlinear utility, vector rewards and lexicographic RL. Cross-check ICLR, ICML, NeurIPS, AAAI, IJCAI, AAMAS, RLC, GECCO, TMLR, JAIR and relevant journals.
