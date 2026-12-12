@@ -1,0 +1,27 @@
+name: Catalog and links
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 5"
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check metadata, duplicates and generated tables
+        run: python3 scripts/catalog.py --check
+      - name: Check local links
+        run: python3 scripts/links.py --local
+      - name: Check external links
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/links.py
